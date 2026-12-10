@@ -153,9 +153,6 @@ synthwave-runner/
 - Partículas calculadas en la GPU
 - Que las luces afecten a los shaders propios de los obstáculos
 
-## 🌐 Publicarlo en GitHub Pages
-
-El repositorio incluye el flujo `.github/workflows/deploy.yml`. Solo activa **Settings → Pages → Source: GitHub Actions** y cada `push` a `main` publica el juego.
 
 ## 👥 Equipo — Grupo *Visual El Que Es*
 
